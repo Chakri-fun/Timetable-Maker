@@ -1,0 +1,106 @@
+@media (prefers-color-scheme: dark) {
+    table.timetable {
+        border-collapse: collapse;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        border: 1px solid #464646ce;
+        background: #1a2636;
+        color: #e2e2e2;
+        border-spacing: 1px;
+        border-collapse: separate;
+        margin-bottom: 40px;
+        padding: 0;
+    }
+    /*.timetable th {
+        background: #174ea6;
+        color: #eaf3ff;
+        border-bottom: 2px solid #4682b4;
+    }
+    .timetable td {
+        background: #22304a;
+        color: #b3d1ff;
+        border-bottom: 1px solid #4682b4;
+    }
+    .timetable td.populated {
+        background: #4682b4;
+        color: #eaf3ff;
+        border: 1px solid #b3d1ff;
+    }*/
+}
+
+@media(prefers-color-scheme: light){
+    table.timetable {
+        border: 1px solid #33110e;
+        background: #eaf3ff; /* soft blue background for table */
+        color: #174ea6;
+        border-spacing: 1px;
+        border-collapse: separate;
+        margin-bottom: 40px;
+        padding: 0;
+    }
+    /*.timetable th {
+        background: #b3d1ff; 
+        color: #174ea6;
+        border-bottom: 2px solid #4682b4;
+    }
+    .timetable td {
+        background: #eaf3ff;
+        color: #174ea6;
+        border-bottom: 1px solid #b3d1ff;
+    }
+    .timetable td.populated {
+        background: #4682b4;
+        color: #fff;
+        border: 1px solid #174ea6;
+    }*/
+}
+
+.draggable-item {
+    cursor: grab;
+    text-align: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.draggable-item.dragging {
+    opacity: 0.5;
+    cursor: grabbing;
+}
+
+.timetable td {
+    transition: background 0.2s, outline 0.2s, box-shadow 0.2s;
+}
+
+.timetable td.drag-over {
+    outline: 2px dashed #4682b4;
+    outline-offset: -2px;
+    background: #6e8fc0;
+    box-shadow: 0 0 8px rgba(80, 80, 255, 0.15);
+}
+
+.timetable td.populated {
+    font-weight: bold;
+    line-height: 1.2;
+    background: #4682b4; /* blue for populated cells */
+    color: #fff;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    border-radius: 6px;
+    border: 1px solid #174ea6;
+}
+
+.timetable td.populated sub {
+    display: block;
+    font-weight: normal;
+    font-size: 0.75em;
+    opacity: 0.8;
+    margin-top: 0.2em;
+}
+
+.timetable th, .timetable td {
+    padding: 1.1em 1.3em; /* increased padding */
+    min-width: 100px;
+    text-align: center;
+    vertical-align: middle;
+    border: none;
+    line-height: 1.5; /* more vertical space */
+    font-size: 1.08rem;
+}

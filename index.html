@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Timetable Maker</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.classless.min.css">
+        <link rel="stylesheet" href="/css/iitm.css">
+        <meta name='viewport' content='width=device-width, initial-scale=1.0'/>
+    </head>
+    <body>
+        <header>
+            <hgroup>
+                <h1>Timetable maker</h1>
+            </hgroup>
+            <nav>
+                <ul>
+                <li><a href="#" data-theme-switcher="auto">Auto</a></li>
+                <li><a href="#" data-theme-switcher="light">Light</a></li>
+                <li><a href="#" data-theme-switcher="dark">Dark</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <div id="content">
+                <label for="institute">Select your Institution: </label>
+                <select onchange="Classifier()" id="institute">
+                    <option value="" selected disabled hidden>Choose here</option>
+                    <option value="IITM">IITM</option>
+                    <option value="Others">Others</option>
+                </select>
+            </div>
+            <div id="classifier"></div>
+            <div id="main-section" ></div>
+            <template id="Others-Template">
+                <h1>Sorry we don't support your Institution at the current time.</h1>
+                <p>You can raise a PR for your Institute Timetable in github.</p>
+            </template>
+        </main>
+        <script src="js/logic.js" defer></script>
+        <script src="js/Theme.js" defer></script>
+    </body>
+</html>
